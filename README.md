@@ -4,9 +4,8 @@ Agentic workflow for parsing job listings, generating tailored resumes & cover l
 
 ## Sample Output
 
-See the generated sample resume: [Markdown](examples/sample-resume.md) · [PDF](examples/sample-resume.pdf)
-
-![Sample Resume Preview](examples/sample-resume.pdf)
+See the generated sample resume: [Markdown](examples/sample-resume.md) 
+<img width="816" height="1051" alt="image" src="https://github.com/user-attachments/assets/6675f78e-9003-4120-9816-9d785717c0fe" />
 
 ## Architecture
 
