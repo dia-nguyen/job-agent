@@ -1,0 +1,18 @@
+{
+  "folders": [
+    {
+      "name": "Vault (Obsidian)",
+      "path": "../../Dianes"
+    },
+    {
+      "name": "Job Agent (Tooling)",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.obsidian": true,
+      "**/.trash": true
+    }
+  }
+}

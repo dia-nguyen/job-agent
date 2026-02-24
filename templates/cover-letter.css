@@ -1,0 +1,118 @@
+/* cover-letter.css — Cover letter PDF styling */
+/* Used by pandoc + Chrome headless via generate-pdf.sh */
+
+/* ═══════════════════════════════════════════════
+   Page size & margins (Chrome headless uses @page)
+   ═══════════════════════════════════════════════ */
+@page {
+  size: Letter;
+  margin: 18mm 20mm;
+}
+
+/* Hide pandoc's title block — title is only for PDF metadata */
+header#title-block-header {
+  display: none;
+}
+
+/* ═══════════════════════════════════════════════
+   Reset & Base
+   ═══════════════════════════════════════════════ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Nunito !important;
+  font-size: 11pt;
+  line-height: 1.6;
+  color: #1a1a1a;
+  max-width: 100%;
+}
+
+/* ═══════════════════════════════════════════════
+   Headings
+   ═══════════════════════════════════════════════ */
+h1 {
+  font-size: 14pt;
+  font-weight: 800;
+  color: #a497c9;
+  margin-bottom: 4pt;
+}
+
+h2 {
+  font-size: 11pt;
+  font-weight: 700;
+  color: #a497c9;
+  border-bottom: 1pt solid #a497c9;
+  padding-bottom: 1pt;
+  margin-bottom: 6pt;
+}
+
+/* ═══════════════════════════════════════════════
+   Paragraphs
+   ═══════════════════════════════════════════════ */
+p {
+  margin-bottom: 11pt;
+  text-align: left;
+}
+
+/* Greeting line */
+body > p:first-child {
+  margin-bottom: 11pt;
+}
+
+/* Sign-off block — name with extra space above */
+body > p:last-child {
+  margin-top: 24pt;
+  margin-bottom: 3pt;
+  line-height: 1.4;
+}
+
+/* ═══════════════════════════════════════════════
+   Inline Formatting
+   ═══════════════════════════════════════════════ */
+strong {
+  font-weight: 700;
+}
+
+a {
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+/* ═══════════════════════════════════════════════
+   Lists
+   ═══════════════════════════════════════════════ */
+ul,
+ol {
+  margin-left: 18pt;
+  margin-bottom: 10pt;
+}
+
+li {
+  margin-bottom: 3pt;
+}
+
+/* ═══════════════════════════════════════════════
+   Horizontal rules
+   ═══════════════════════════════════════════════ */
+hr {
+  border: none;
+  border-top: 0.5pt solid #ddd;
+  margin: 12pt 0;
+}
+
+/* ═══════════════════════════════════════════════
+   Print overrides
+   ═══════════════════════════════════════════════ */
+@media print {
+  a {
+    color: #1a1a1a !important;
+    text-decoration: none !important;
+  }
+  p {
+    page-break-inside: avoid;
+  }
+}
